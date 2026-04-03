@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Output / artifacts
+output/
+figures/
+*.log
+
+# Large data archives (keep unzipped CSVs, skip zip)
+sachs.zip
